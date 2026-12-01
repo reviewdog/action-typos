@@ -1,7 +1,7 @@
 #!/bin/sh
 set -e
 
-TYPOS_VERSION=v1.52.2
+TYPOS_VERSION=v1.53.0
 if [ -n "${INPUT_TYPOS_VERSION}" ]; then
   TYPOS_VERSION="v${INPUT_TYPOS_VERSION#v}"
 fi
